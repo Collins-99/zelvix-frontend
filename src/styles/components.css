@@ -1,0 +1,238 @@
+/* Buttons, cards, boxes, notices, pills, forms, empty states */
+
+/* Buttons — navy text on gold, per the brand flyer */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--s-2);
+  min-height: 44px;
+  padding: 0 var(--s-5);
+  border-radius: var(--r-md);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: var(--fs-sm);
+  letter-spacing: 0.01em;
+  background: var(--gold);
+  color: var(--navy);
+  border: 2px solid var(--gold);
+  transition:
+    background var(--dur-base) var(--ease),
+    border-color var(--dur-base) var(--ease),
+    color var(--dur-base) var(--ease),
+    transform var(--dur-fast) var(--ease);
+}
+
+.btn:hover {
+  background: var(--gold-600);
+  border-color: var(--gold-600);
+  color: var(--navy);
+}
+
+.btn:active {
+  transform: scale(0.98);
+}
+
+.btn.ghost {
+  background: transparent;
+  color: var(--navy);
+  border-color: var(--line);
+}
+
+.btn.ghost:hover {
+  border-color: var(--navy);
+  color: var(--navy);
+  background: var(--white);
+}
+
+.btn.ghost-light {
+  background: transparent;
+  color: var(--white);
+  border-color: rgba(255, 255, 255, 0.45);
+}
+
+.btn.ghost-light:hover {
+  border-color: var(--gold);
+  color: var(--gold);
+  background: transparent;
+}
+
+.btn.dark {
+  background: var(--navy);
+  border-color: var(--navy);
+  color: var(--white);
+}
+
+.btn.dark:hover {
+  background: var(--navy-2);
+  border-color: var(--navy-2);
+  color: var(--white);
+}
+
+.btn.wa {
+  background: var(--green);
+  border-color: var(--green);
+  color: var(--white);
+}
+
+.btn.wa:hover {
+  background: var(--green-600);
+  border-color: var(--green-600);
+  color: var(--white);
+}
+
+.btn.sm {
+  min-height: 36px;
+  padding: 0 var(--s-4);
+  font-size: var(--fs-xs);
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Cards */
+.card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: var(--r-card);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  transition:
+    transform var(--dur-base) var(--ease),
+    box-shadow var(--dur-base) var(--ease);
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-hover);
+}
+
+/* Box — summary panels, reach-us card, order blocks */
+.box {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: var(--r-card);
+  padding: var(--s-5);
+}
+
+/* Notice — slim inline message */
+.notice {
+  padding: var(--s-3) var(--s-4);
+  border-radius: var(--r-md);
+  background: var(--gold-soft);
+  color: var(--ink);
+  font-size: var(--fs-sm);
+  border: 1px solid var(--gold);
+}
+
+/* Tag pill */
+.pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px var(--s-3);
+  border-radius: var(--r-pill);
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  background: var(--navy);
+  color: var(--gold);
+  white-space: nowrap;
+}
+
+.pill.gold {
+  background: var(--gold);
+  color: var(--navy);
+}
+
+/* Eyebrow — small caps label above headings */
+.eyebrow {
+  display: inline-block;
+  font-family: var(--font-body);
+  font-size: var(--fs-xs);
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--gold-600);
+  margin-bottom: var(--s-2);
+}
+
+.sec.dark .eyebrow {
+  color: var(--gold);
+}
+
+/* Price — tabular numerals so prices line up */
+.price {
+  font-family: var(--font-display);
+  font-weight: 700;
+  color: var(--navy);
+  font-variant-numeric: tabular-nums;
+}
+
+.sec.dark .price {
+  color: var(--gold);
+}
+
+/* Form controls */
+input,
+select,
+textarea {
+  width: 100%;
+  min-height: 44px;
+  padding: var(--s-3) var(--s-4);
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: var(--r-md);
+  color: var(--ink);
+  transition:
+    border-color var(--dur-base) var(--ease),
+    box-shadow var(--dur-base) var(--ease);
+}
+
+textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: var(--gold);
+  box-shadow: 0 0 0 3px var(--gold-soft);
+}
+
+input.err,
+select.err,
+textarea.err {
+  border-color: var(--danger);
+}
+
+label {
+  display: block;
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  color: var(--ink);
+  margin-bottom: var(--s-1);
+}
+
+/* Empty state */
+.empty {
+  text-align: center;
+  padding: var(--s-8) var(--s-4);
+}
+
+.empty h3 {
+  margin-bottom: var(--s-2);
+}
+
+.empty p {
+  margin: 0 auto var(--s-5);
+  color: var(--muted);
+}

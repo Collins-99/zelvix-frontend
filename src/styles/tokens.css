@@ -1,0 +1,89 @@
+/* ZELVIX design tokens — single source of truth.
+   Brand: navy #0B1B34, gold #FFC400, white.
+   No component should hardcode a color, radius, shadow, or duration. */
+
+:root {
+  /* Brand — navy */
+  --navy: #0b1b34;
+  --navy-2: #12274a;
+
+  /* Brand — gold */
+  --gold: #ffc400;
+  --gold-600: #e6b000;
+  --gold-soft: #fff3c4;
+
+  /* Surfaces */
+  --white: #ffffff;
+  --paper: #f7f8fa;
+  --grey: #f1f3f6;
+
+  /* Text */
+  --ink: #171a21;
+  --ink-2: #3a404d;
+  --muted: #6b7280;
+
+  /* Lines */
+  --line: #e3e6eb;
+
+  /* Semantic */
+  --green: #1f7a4d;
+  --green-600: #18653f;
+  --danger: #c0392b;
+
+  /* Typography */
+  --font-body: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-display: "Sora", var(--font-body);
+
+  --fs-xs: 0.75rem;
+  --fs-sm: 0.875rem;
+  --fs-base: 1rem;
+  --fs-lg: 1.125rem;
+  --fs-xl: 1.375rem;
+  --fs-2xl: 1.75rem;
+  --fs-3xl: 2.25rem;
+  --fs-4xl: 3rem;
+
+  --lh-tight: 1.15;
+  --lh-normal: 1.55;
+
+  /* Spacing scale */
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 24px;
+  --s-6: 32px;
+  --s-7: 48px;
+  --s-8: 64px;
+  --s-9: 96px;
+
+  /* Radius */
+  --r-sm: 8px;
+  --r-md: 10px;
+  --r-card: 12px;
+  --r-lg: 16px;
+  --r-pill: 999px;
+
+  /* Shadow */
+  --shadow: 0 1px 2px rgba(11, 27, 52, 0.04), 0 8px 24px rgba(11, 27, 52, 0.06);
+  --shadow-hover:
+    0 2px 4px rgba(11, 27, 52, 0.06), 0 14px 32px rgba(11, 27, 52, 0.1);
+
+  /* Motion */
+  --dur-fast: 120ms;
+  --dur-base: 200ms;
+  --dur-slow: 350ms;
+  --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+
+  /* Layout */
+  --container: 1200px;
+  --header-h: 68px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-fast: 0ms;
+    --dur-base: 0ms;
+    --dur-slow: 0ms;
+  }
+}
